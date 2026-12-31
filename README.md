@@ -3,7 +3,11 @@
 原创 2D 横版忍者格斗游戏，对标《火影忍者》手游的连段、替身、奥义与格斗节奏。整个游戏就是一个单文件 HTML（Canvas + 原生 JS），打开即玩，无需安装。
 
 - 在线试玩：https://4mngsbfpb14sd.doubao.link/app/app_17mnsz5krkc
-- GitHub Pages：https://xgbuhuixiaxue.github.io/yingren-final-duel/ （首次构建完成后生效）
+- 仓库入口：`index.html`（完整可运行的单文件游戏）
+
+## 开启 GitHub Pages（可选）
+
+仓库目前未自动开启 Pages。如需用 GitHub Pages 在线游玩：进入仓库 **Settings → Pages → Build and deployment**，Source 选择 **Deploy from a branch**，Branch 选择 **main / (root)** 保存，稍等片刻即可通过 `https://xgbuhuixiaxue.github.io/yingren-final-duel/` 访问。
 
 ## 模式
 
@@ -49,4 +53,4 @@
 
 直接用浏览器打开 `index.html` 即可；触屏设备会自动显示虚拟按键。
 
-仓库中的 `index.html` 由 GitHub Actions 自动从在线版本同步清洗生成，每次推送都会重新构建并部署 GitHub Pages。
+仓库中的 `index.html` 由 GitHub Actions 自动从在线版本同步清洗生成，每次推送都会重新同步。
